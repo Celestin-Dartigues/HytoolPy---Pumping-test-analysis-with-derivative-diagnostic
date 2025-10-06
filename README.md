@@ -3,12 +3,19 @@ This package is a translation of some of the functionality of the Matlab HYTOOL 
 
 The model available are 
 Agawarl (1970) for large diameter well with well bore storage and skin effect. The aquifer is confined and homogeneous.
+
 Boulton (1963) model non-steady conditions near a pumped well in an unconfined aquifer.
+
 Barker (1988) general radial flow model. 
+
 Hantush-Jacob (1955) model for pumping tests in leaky aquifers.
+
 Jacob straight-line method (Cooper & Jacob, 1946).
+
 Papadopulos and Cooper (1967) solution for a pumping test in a large diameter well. The aquifer is confined and homogeneous.
+
 Theis (1941) with various boundary conditions (constant head,..) for confined aquifer.
+
 Warren and Root (1963) solution confined aquifer with double porosity.
 
 It uses the derivative method to diagnose test curves and choose the right analytical solution. 
